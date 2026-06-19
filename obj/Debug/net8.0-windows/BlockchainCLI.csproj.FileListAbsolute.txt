@@ -1,0 +1,28 @@
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.exe
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.deps.json
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.runtimeconfig.json
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.dll
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.pdb
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.AssemblyInfoInputs.cache
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.AssemblyInfo.cs
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.csproj.CoreCompileInputs.cache
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainPatientGUI.dll
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\refint\BlockchainPatientGUI.dll
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainPatientGUI.pdb
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.genruntimeconfig.cache
+C:\Course and Coding\BLC MP\BlockchainPatientManagement\obj\Debug\net8.0-windows\ref\BlockchainPatientGUI.dll
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.AssemblyInfo.cs
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainPatientGUI.dll
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\refint\BlockchainPatientGUI.dll
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainPatientGUI.pdb
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.exe
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.deps.json
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.runtimeconfig.json
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.dll
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\bin\Debug\net8.0-windows\BlockchainPatientGUI.pdb
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\BlockchainCLI.genruntimeconfig.cache
+C:\Users\DELL\Desktop\BLOCK CHAIN\BlockchainPatientManagement\obj\Debug\net8.0-windows\ref\BlockchainPatientGUI.dll

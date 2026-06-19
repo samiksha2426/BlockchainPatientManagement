@@ -1,0 +1,575 @@
+{
+  "Blockchain": {
+    "Chain": [
+      {
+        "Index": 0,
+        "Timestamp": "2026-04-08T17:47:53.2454772Z",
+        "Data": "Genesis Block - Patient Management System",
+        "PreviousHash": "0",
+        "Hash": "00a2eff280785f77f58fc197689d739d50560e0788daaa5aee9ce105d717a499",
+        "Nonce": 194
+      },
+      {
+        "Index": 1,
+        "Timestamp": "2026-04-08T17:47:53.3140902Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1001,\r\n  \u0022FirstName\u0022: \u0022John\u0022,\r\n  \u0022LastName\u0022: \u0022Doe\u0022,\r\n  \u0022Email\u0022: \u0022john.doe@email.com\u0022,\r\n  \u0022Phone\u0022: \u0022555-0101\u0022,\r\n  \u0022DateOfBirth\u0022: \u00221985-03-15T00:00:00\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Hypertension, Diabetes\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.2819543\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00a2eff280785f77f58fc197689d739d50560e0788daaa5aee9ce105d717a499",
+        "Hash": "0053c2657f6601c3842d7f4eff409e8b0cc2a8e18d7dd7b405ecd9b7f2cc0003",
+        "Nonce": 58
+      },
+      {
+        "Index": 2,
+        "Timestamp": "2026-04-08T17:47:53.3146677Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1002,\r\n  \u0022FirstName\u0022: \u0022Jane\u0022,\r\n  \u0022LastName\u0022: \u0022Smith\u0022,\r\n  \u0022Email\u0022: \u0022jane.smith@email.com\u0022,\r\n  \u0022Phone\u0022: \u0022555-0102\u0022,\r\n  \u0022DateOfBirth\u0022: \u00221990-07-22T00:00:00\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Asthma\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.3145051\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0053c2657f6601c3842d7f4eff409e8b0cc2a8e18d7dd7b405ecd9b7f2cc0003",
+        "Hash": "0041d15a81666f60eee633d57ca5387a0c77287b24de131a80b0c6f95f15c43f",
+        "Nonce": 243
+      },
+      {
+        "Index": 3,
+        "Timestamp": "2026-04-08T17:47:53.3154257Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1003,\r\n  \u0022FirstName\u0022: \u0022Michael\u0022,\r\n  \u0022LastName\u0022: \u0022Johnson\u0022,\r\n  \u0022Email\u0022: \u0022m.johnson@email.com\u0022,\r\n  \u0022Phone\u0022: \u0022555-0103\u0022,\r\n  \u0022DateOfBirth\u0022: \u00221978-11-08T00:00:00\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Heart Surgery\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.31538\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0041d15a81666f60eee633d57ca5387a0c77287b24de131a80b0c6f95f15c43f",
+        "Hash": "00ddae408b071b91829ed16bf0fdeb5c51f5e5bd8bb210af4ead5f1a0ce9e3b7",
+        "Nonce": 139
+      },
+      {
+        "Index": 4,
+        "Timestamp": "2026-04-08T17:47:53.3263224Z",
+        "Data": "{\r\n  \u0022Id\u0022: 2001,\r\n  \u0022PatientId\u0022: 1001,\r\n  \u0022ServiceDescription\u0022: \u0022Annual Physical Examination\u0022,\r\n  \u0022Amount\u0022: 250.00,\r\n  \u0022ServiceDate\u0022: \u00222026-04-08T23:17:53.3170638\u002B05:30\u0022,\r\n  \u0022Doctor\u0022: \u0022Dr. Sarah Mitchell\u0022,\r\n  \u0022DoctorSignature\u0022: null,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.3170976\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00ddae408b071b91829ed16bf0fdeb5c51f5e5bd8bb210af4ead5f1a0ce9e3b7",
+        "Hash": "0026623725d9b3165ff91652274fc74441b04139a59b8313c2fc4e2b0e1ef6dd",
+        "Nonce": 71
+      },
+      {
+        "Index": 5,
+        "Timestamp": "2026-04-08T17:47:53.3269441Z",
+        "Data": "{\r\n  \u0022Id\u0022: 2002,\r\n  \u0022PatientId\u0022: 1002,\r\n  \u0022ServiceDescription\u0022: \u0022Chest X-Ray\u0022,\r\n  \u0022Amount\u0022: 450.00,\r\n  \u0022ServiceDate\u0022: \u00222026-04-08T23:17:53.3268547\u002B05:30\u0022,\r\n  \u0022Doctor\u0022: \u0022Dr. Michael Chen\u0022,\r\n  \u0022DoctorSignature\u0022: null,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.326855\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0026623725d9b3165ff91652274fc74441b04139a59b8313c2fc4e2b0e1ef6dd",
+        "Hash": "00f962ee727168a5f9fb6c2afcc2d3a174b1bd73772632ad1dcad9d119b22a77",
+        "Nonce": 310
+      },
+      {
+        "Index": 6,
+        "Timestamp": "2026-04-08T17:47:53.3285574Z",
+        "Data": "{\r\n  \u0022Id\u0022: 2003,\r\n  \u0022PatientId\u0022: 1003,\r\n  \u0022ServiceDescription\u0022: \u0022Cardiac Stress Test\u0022,\r\n  \u0022Amount\u0022: 850.00,\r\n  \u0022ServiceDate\u0022: \u00222026-04-08T23:17:53.3285164\u002B05:30\u0022,\r\n  \u0022Doctor\u0022: \u0022Dr. Robert Hayes\u0022,\r\n  \u0022DoctorSignature\u0022: null,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.3285166\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00f962ee727168a5f9fb6c2afcc2d3a174b1bd73772632ad1dcad9d119b22a77",
+        "Hash": "000603d24500ae640cde2462a993cdf87006bdf5d47067d001cba8ac97223535",
+        "Nonce": 798
+      },
+      {
+        "Index": 7,
+        "Timestamp": "2026-04-08T17:47:53.5037485Z",
+        "Data": "{\r\n  \u0022Id\u0022: 3001,\r\n  \u0022FirstName\u0022: \u0022Sarah\u0022,\r\n  \u0022LastName\u0022: \u0022Mitchell\u0022,\r\n  \u0022Specialty\u0022: \u0022General Practice\u0022,\r\n  \u0022LicenseNumber\u0022: \u0022LIC-78901\u0022,\r\n  \u0022Email\u0022: \u0022s.mitchell@clinic.com\u0022,\r\n  \u0022Phone\u0022: \u0022555-0201\u0022,\r\n  \u0022YearsOfExperience\u0022: 12,\r\n  \u0022PublicKey\u0022: \u0022MIIBCgKCAQEAyyMykFPZUZT2\\u002B4eY1tG3Q36ZeONpZmIf6GxHOAmLrwJCFx2iG8jKH2PHn5GeQ/1mpNHbpu20j1DsTtL0WyIfmVTiDdz\\u002BKsvJ9U4E7Uv8OWWi/AtC\\u002BwlHXVNX5KtAXY80T/wByh2LsU2y1dV/kO5tBFkLq9F4S2Sq7GvOrkbF8e\\u002BazgBcpGOQXTPvLXQhf4b45DUSvQktpBSvDm7Hv93Hj\\u002BHTWIIRKdG8h9VUCiuYt/Z1YqxBFaBUyYAPDfDtZhPDiMUO345r4xe9rYHCMA1pYoNsQjen9DobAGZ6VoZE1h9e\\u002BCJINEGT1Ph5FNfGY1dHdjKcMdeqzJQtf0a8RM1myQIDAQAB\u0022,\r\n  \u0022PrivateKey\u0022: \u0022MIIEowIBAAKCAQEAyyMykFPZUZT2\\u002B4eY1tG3Q36ZeONpZmIf6GxHOAmLrwJCFx2iG8jKH2PHn5GeQ/1mpNHbpu20j1DsTtL0WyIfmVTiDdz\\u002BKsvJ9U4E7Uv8OWWi/AtC\\u002BwlHXVNX5KtAXY80T/wByh2LsU2y1dV/kO5tBFkLq9F4S2Sq7GvOrkbF8e\\u002BazgBcpGOQXTPvLXQhf4b45DUSvQktpBSvDm7Hv93Hj\\u002BHTWIIRKdG8h9VUCiuYt/Z1YqxBFaBUyYAPDfDtZhPDiMUO345r4xe9rYHCMA1pYoNsQjen9DobAGZ6VoZE1h9e\\u002BCJINEGT1Ph5FNfGY1dHdjKcMdeqzJQtf0a8RM1myQIDAQABAoIBAANJGnRDJuyu4B/JXat70N8CmTDfXMEPLTzxI2XAocW\\u002B35rIG\\u002BsfIEXJs1zdWhX3b0WTL15P0e/Pe0L7HoCq2J/\\u002BQ3m97U575VRWYrYD2JyFDFHPTNIKoGDeDDnimzPoMQxqIw1F1RCVFSNoRJvvf0vmtM2eobd2dV1FkR44ftMe6ZlQbdu/GUYaYVsJi9OhUC2iE3WB0o\\u002BhMw3I5pK98p2zQNBZsSHGrpbB4KKU9z1gj4h3sd3MmiGjrz\\u002BKMR8GgH1kY9flfDJRaWcD3IaW1NyAmhvbH6Y7MxJdK9rNkHB9XaL5hMkG7Oj9fRJ7ToJKOPojrESe/wZSKWgu3ltKJ5ECgYEA8\\u002B\\u002BWAXBOoQaBWgIIiwHRqD0yYiJD4PRSFZBCjgT5zgvKyCcFce0w6w5sHyCAG2Gx2XyIRWLfrYVVGagClnY9WOxYeE/XMgEZae3bgORH7qv0Ouguo\\u002BWAQU9RzhgXPZmgI66V9rNAueIauK7mfzzQoxy\\u002B639k7WQpgGEmr2czTqsCgYEA1S8SpYvCk0ZbxSEPH2JiSDZn3C1Mh0OfLJNvwv5jKecj9glGKnmIlEQqj5wAD5ve9IawdgYzoO3AeuYQ9RK0uOK7gT1IG/uwJUaW6MtxkRfGl6QfWqx32Fkc1NLcX52hftPlQHdprn9UE3wR4kwGVgNRTCh7hQ9BM8vyCHrxUFsCgYATUGP7Jy5Cl6ZEPyb4AqPcA0Rq\\u002BrWPKSkapfpvDjvNMafToytOMu6Nne23pTYfdOPFCZQskkCNl6H\\u002BTwwtZ51B3iy/EetC/U1K0tdvZCPB5QGIbHvM5E38XdBnVgb5DKHeUWN0TgsQ7LMa7lY3utP2Jj\\u002BDm\\u002Bmc1jJnBMowVyZ70wKBgGzKDNX2MGE/sm0ypaj6Z/U57l5pr3gHhh8VTh9P\\u002BgLUNYHE0c2zH4OqFZ4bmdxdSrW2Vi6kk4w4R9Vvuo\\u002BV8Cu5aL5XK4k8M3OSRkieKWJFo86WrnlzMeVx9EiXImaY5mT2dTMkvQWTbLBUzDuTWFhkcQRQVFhepINuPCEfvC2pAoGBAMpcpFoQsojdwYoP9\\u002Btl74sW6irgaZffZ681sid5sFhdxjJjEdHnEinq3kFAKLG4r73MoBuxvz4JuK7Ze7PZmaQwr1ZK7zAIyXG00se35n6NcEp7YaicQUx9MSm5\\u002BKbnylqu63HBPS2H5B/GH4ot1SiBeNAh6HTcNcAd4StfKBd3\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.500004\u002B05:30\u0022\r\n}",
+        "PreviousHash": "000603d24500ae640cde2462a993cdf87006bdf5d47067d001cba8ac97223535",
+        "Hash": "0065086eca3936045d91fb1dbd9809b446f3835aab793b138b2fc562bb001473",
+        "Nonce": 127
+      },
+      {
+        "Index": 8,
+        "Timestamp": "2026-04-08T17:47:53.5693073Z",
+        "Data": "{\r\n  \u0022Id\u0022: 3002,\r\n  \u0022FirstName\u0022: \u0022Michael\u0022,\r\n  \u0022LastName\u0022: \u0022Chen\u0022,\r\n  \u0022Specialty\u0022: \u0022Radiology\u0022,\r\n  \u0022LicenseNumber\u0022: \u0022LIC-45678\u0022,\r\n  \u0022Email\u0022: \u0022m.chen@clinic.com\u0022,\r\n  \u0022Phone\u0022: \u0022555-0202\u0022,\r\n  \u0022YearsOfExperience\u0022: 8,\r\n  \u0022PublicKey\u0022: \u0022MIIBCgKCAQEA2feST792gyL4t09LZKAUm0jut\\u002BEQKmy7lieHFZpXbCf9vLrti87PG/R1ilSMa\\u002By9blL3B8vD5Q0vT0PoxmIRm1mj8ID9lDgXuqw2qbY7REcdlNoCFfEC2nij/67nrQyCH5xOZXRxbFdCqzj/dALWH3UkbsRu05fGXPDB0pU1pwsoZGYwb5UdyZw6zvXgR0kwVDifeTzl9cvoyKt2XPtw9lLM8iUuJioBV3Do4\\u002BOSZHyAXr\\u002BPJasELMxgiPPOTGiqXGmL9j2axfoG3TOE20BPpMPhp7qFTeh9TNeM\\u002B2Mb6dtZbcbCEd6VIMz0IGyw4VrkWFia3rv1I1lKg7qI4QT5LQIDAQAB\u0022,\r\n  \u0022PrivateKey\u0022: \u0022MIIEpAIBAAKCAQEA2feST792gyL4t09LZKAUm0jut\\u002BEQKmy7lieHFZpXbCf9vLrti87PG/R1ilSMa\\u002By9blL3B8vD5Q0vT0PoxmIRm1mj8ID9lDgXuqw2qbY7REcdlNoCFfEC2nij/67nrQyCH5xOZXRxbFdCqzj/dALWH3UkbsRu05fGXPDB0pU1pwsoZGYwb5UdyZw6zvXgR0kwVDifeTzl9cvoyKt2XPtw9lLM8iUuJioBV3Do4\\u002BOSZHyAXr\\u002BPJasELMxgiPPOTGiqXGmL9j2axfoG3TOE20BPpMPhp7qFTeh9TNeM\\u002B2Mb6dtZbcbCEd6VIMz0IGyw4VrkWFia3rv1I1lKg7qI4QT5LQIDAQABAoIBAQCfAZTxqknJVny8NRNZ39HIikbjS0Mgv9uEqWdJIiO\\u002BWdonkPHzuLWrvgT1GcKqhLSYQ9vECyjn8ltd5rtr5WTUwGrw6xiRxO3Clxj1a2QG5h41VWiKGxyqxbFVt4F44xQV/U/PgUew8mNHRzhLqDoODsW6LIBwyVrCuDuc5I6UQR3PKTA4S971aGdF0RZT5fXpdG5WuXazsZlCr7wOFv4rjEY9Jzu\\u002B2cn0a2iSvx8B0Ho5ZCxhWq\\u002Bnkfn7b5BvLuHBJ8mxKMXQEFtp/EPvpo6j\\u002B/O2ai3ESvmzmL1DVRTGxSH3qzuaMliJRkuh/oEkiB4a5574ddEeB6xJLrKFHK/9AoGBAOhMiSBxhoV9THt9x7q\\u002BTp8zTRsAvkhSFxDX\\u002BZWuWU\\u002BdxMBSiztDfV1qfCne4Te83yJp4iY8DJgmWkLWP3wMKlMEKUjNPF2GpZudRSfVWtkenFW14i7HGXtt02410UZYns2c5mz6g4XxQofk1KAKs7Jr6FJ974HHErYnzyZjSBCrAoGBAPA0ssI\\u002B7DIBxIMoE3wvFsE3ZZ11v6wg177MdGRHW62IaYriMcp1HDdM3c00A4ytmp1RlA7NRsAaNNRF5SlivIYMNlSOxG0/S/Ye2LRLHPZXfbA5zSKW49Y\\u002BbDcU2T\\u002Bd5Taf6ZKzDYfp2HpV2ji8WCg4ikvWN2E0JM\\u002B8yPYago2HAoGAU90ttFTH5/FwZzTlonmKENeIgrMl/x4DzcTrCirDe4bNvVEPivm2jL8gzEz2qhS5ycbIKl2LfnJ6K58FlFcgAJCEBxBxNqKhryh8CwFvpuryLc9YNOMURAdGSYeMYgUkb76xQa6/RN/w0Pa//HdgoI1sdjuY\\u002BBVSoAiHNKirH7kCgYEAhflOjsrboFSeD20l2QjGj0PfmEBZhJ7Y1mFgtaGbP6GrBDx\\u002B\\u002BuXws\\u002BNafp55MFiPuRkMFGloAbNcLd1CIKAieD2NfAIZCrnYG1E/GugeIkPQJZ9Hi/hO4Wr1no8xUKs3cg0lEJ5veJP0Gt\\u002BRlD1wihZnBD9ZqgyUT42DJMjKcjcCgYBONma7Jg0ADb3XB/lbsnGYPidGYKLQHwe4ncqTcm\\u002BZM6drtfbtlINk35pmrXftQVgkIx8ly1xuhha/ko2HXutN1zvNcBPOBqZsLWvRyVOaTiwLn7QMF7OaC4Qh8s3mcGjFBPYNOvbvEanZDhb\\u002BPZ\\u002BUI5g7sdRZP62cdKDZit0GFQ==\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.5684396\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0065086eca3936045d91fb1dbd9809b446f3835aab793b138b2fc562bb001473",
+        "Hash": "005e282ce9d6672c4b8bbc2105ac179b2aa15a4d86ba5375ec1149ea989489a8",
+        "Nonce": 193
+      },
+      {
+        "Index": 9,
+        "Timestamp": "2026-04-08T17:47:53.6483064Z",
+        "Data": "{\r\n  \u0022Id\u0022: 3003,\r\n  \u0022FirstName\u0022: \u0022Robert\u0022,\r\n  \u0022LastName\u0022: \u0022Hayes\u0022,\r\n  \u0022Specialty\u0022: \u0022Cardiology\u0022,\r\n  \u0022LicenseNumber\u0022: \u0022LIC-12345\u0022,\r\n  \u0022Email\u0022: \u0022r.hayes@clinic.com\u0022,\r\n  \u0022Phone\u0022: \u0022555-0203\u0022,\r\n  \u0022YearsOfExperience\u0022: 20,\r\n  \u0022PublicKey\u0022: \u0022MIIBCgKCAQEAzN7T0yCptI0ThVOeKI5K\\u002BupDnSDQx866ulZX2zPVc97ifwPCQ/w5IrUaqOhZXYBMn1MQISj\\u002BQAtXPRPBk1dRQ7e3bDFV7ZvSYT5BDJgIsmMqWZrgguyiRBW9LYLKWe8PvQilZ/N0tbMqJEwSTs/GPQpeOH9lHqGgpYjj8AjmY382YD66TGibBIlD\\u002BiFP2N8EVy7k3i9tfYAp605yWo5EJHFIkcbbQlE1hUxGT2mFBGe13xD9GoFizPahZzBl2OjzxTotfqB9r6SuvNYkb082H\\u002B2Awe7Ax0QIWuzymDT997uZIW25wlcjfdMIAeTOB5tnMMCNS6pei\\u002Bri/Z/tmeNMPQIDAQAB\u0022,\r\n  \u0022PrivateKey\u0022: \u0022MIIEogIBAAKCAQEAzN7T0yCptI0ThVOeKI5K\\u002BupDnSDQx866ulZX2zPVc97ifwPCQ/w5IrUaqOhZXYBMn1MQISj\\u002BQAtXPRPBk1dRQ7e3bDFV7ZvSYT5BDJgIsmMqWZrgguyiRBW9LYLKWe8PvQilZ/N0tbMqJEwSTs/GPQpeOH9lHqGgpYjj8AjmY382YD66TGibBIlD\\u002BiFP2N8EVy7k3i9tfYAp605yWo5EJHFIkcbbQlE1hUxGT2mFBGe13xD9GoFizPahZzBl2OjzxTotfqB9r6SuvNYkb082H\\u002B2Awe7Ax0QIWuzymDT997uZIW25wlcjfdMIAeTOB5tnMMCNS6pei\\u002Bri/Z/tmeNMPQIDAQABAoIBAA8GEDadYJSS\\u002B\\u002Bl9Fk4XETyRTWAKdgURDfR4PH0gsfiLUcTKu8ZMiswWx9u3HkaTEAtnBfnIjcyYiE88UafCcX0rzdGrVIfWM3laHV8VDx4103c6ulgfjk674WGjA7/QnjDYn3ieC\\u002BL/Ponm4jjRV9JGHl66SOoUJDm/bie\\u002BH1cQbXL2pTASGSEzU6yUBenTjfr2XCD4fkzpjvTYoa/bVv4lVnOjrSQubjVNKGLfdU0xii/OMsmwCGFHjFrwr8MQEmLG2\\u002B2Fri3kn8SQ9JV5WDX2TkOC0Jw2cmiuY1bwhzzP1/nSmpGeCdk7/3DQLikvpIgSY2XVN\\u002B12Bbq7yLZ8GukCgYEA\\u002BILT\\u002B\\u002Br67pB6sk/8uk5DXrPXMoQ6kE/gW\\u002B\\u002BstyENVZmiRMkEArsqN9hz1zi5RaGs0HVIVfP8FP9nxIxaFyMkZgA1PHLKGrpGpWcbKimbAAi\\u002BUKY\\u002BGccx9a7yqJcPrEzm9qDeys6cOSiLOFZoEfv14W7HQSnck5pw16EMuZSdxN8CgYEA0wtT7/yvjc8eZVoLvFPgzCz3OcqHfi6XLrGc6LA72lQIZ43XXX1Eet3HMTDnbDOY8emafgjcVpNJve8hKcGaE4fNgbLL2wtggTprVfmJS4ptEmUkBYwbGF1QQrCBx9kddjO3gHcNuGhbsm\\u002B9/NoDLjPPI2yqAp/EqTQ5iA\\u002BrFmMCgYBF6GfBwkR8v\\u002BAEMUQjFMkW5vhumYvv9MhklHO9wGqD3ggr2XBrZENoGlfb/3T/BZAbxCJpK42KSp7iR6lAQP6IQx62toPsKOKevPaDUdjslYkUHu/xSHvhZSmWC4i5K5j9YBvMaXrBCYrAem4kQQDWPdeHmUMXsqZzwjZWLlyDeQKBgH1NaX3Amn7o7VQhvXwIlRzEydiPLhk2El8P52ikUjUT1ZWeOrNwT7tfeAf10EGG9RUUrLyOCDyC4LKbiyYeo5ta8yJBhRW90IOJqvb13JV0T8QvNs7wW5oAtUmTQMrmVr66gAYPKZ9GnsL342aADoldC2wt9VbvgzUvI8VsABmfAoGAPp7tW6JcIiMXdUt9vwgGAO0Haqo6eaWbiakTqzFBBDXTABmNRhYVh64MlFQDyF5xkAMvx/ngYZyc7xaeQHmDsCINjfruH\\u002BGKCzeaiQCrIDHuJDQon71I2uAWpu43sV9faqcXnDxSM2GBqe8yu9GfLtTB0KmaG4nU7i7euELYuhk=\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:17:53.6481885\u002B05:30\u0022\r\n}",
+        "PreviousHash": "005e282ce9d6672c4b8bbc2105ac179b2aa15a4d86ba5375ec1149ea989489a8",
+        "Hash": "0028eba3641498e800623044593be5fc2d174a50a650f6d4050b9c6b1c5e0de1",
+        "Nonce": 268
+      },
+      {
+        "Index": 10,
+        "Timestamp": "2026-04-08T17:50:41.0585565Z",
+        "Data": "{\r\n  \u0022Id\u0022: 3004,\r\n  \u0022FirstName\u0022: \u0022samiksha\u0022,\r\n  \u0022LastName\u0022: \u0022sawant\u0022,\r\n  \u0022Specialty\u0022: \u0022gynac\u0022,\r\n  \u0022LicenseNumber\u0022: \u0022123-123\u0022,\r\n  \u0022Email\u0022: \u0022sam@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u00229137073964\u0022,\r\n  \u0022YearsOfExperience\u0022: 5,\r\n  \u0022PublicKey\u0022: \u0022MIIBCgKCAQEAqwkMirX1z2ekDGKHWDD0hM9Oi0zg/Rx7\\u002B8NhyS1G5j6hErViVRS0g0CIEbM6eAAibmUUjavcyXApDVylFDQD2UxN9ltP\\u002BmTx9K0U9aXZrgdHtlePbaTyOlBRrNTF9AXftbiIeYtn3TrYGAWMFxSHgJ10MW0n84NTe5pPBOKCKMEJVrzd0WQTyKTv30Br5oHbfnJi1FsTXApBqqH8WthXthJNeefuUmrDdtwGMI5X4CEfrvUMRsItTjJdU5vTssvPNsi5QT9pyGvAc89GnEBffRqpjzNBJUcRx4yhvWhu/6SOPSlr2g5LS4Z33RiamVLi4itEZpEQC1TPbjJLAYYIqQIDAQAB\u0022,\r\n  \u0022PrivateKey\u0022: \u0022MIIEogIBAAKCAQEAqwkMirX1z2ekDGKHWDD0hM9Oi0zg/Rx7\\u002B8NhyS1G5j6hErViVRS0g0CIEbM6eAAibmUUjavcyXApDVylFDQD2UxN9ltP\\u002BmTx9K0U9aXZrgdHtlePbaTyOlBRrNTF9AXftbiIeYtn3TrYGAWMFxSHgJ10MW0n84NTe5pPBOKCKMEJVrzd0WQTyKTv30Br5oHbfnJi1FsTXApBqqH8WthXthJNeefuUmrDdtwGMI5X4CEfrvUMRsItTjJdU5vTssvPNsi5QT9pyGvAc89GnEBffRqpjzNBJUcRx4yhvWhu/6SOPSlr2g5LS4Z33RiamVLi4itEZpEQC1TPbjJLAYYIqQIDAQABAoIBAFiT3if0ZrKcdUxotrmI2QnzJzVjgl3zo45WuMzsovxZUSgUQjHYAEi9YfrwvIYrY6mStdtNN5IngUtHQMM\\u002B0QN3ziSZU8lVAC38eY9i7mJ/qLcZj9F0DHMA59u/cimX5S0CvcNc3FSpxgJi1ROa8TY91VBHvNoTmGe6GdRozon13iTtxttB\\u002BnYwlLq0Uct\\u002BvoQNaHjTRHijjkcmHSKFXBx96zfL8bqiLzGx2BcfGqj5\\u002BUdpSGORCfL111mU/ajiVdypQfz5MIN8dAWjvWRdazeHKhtM0zYI1T8ejiWUKC8zm1/8XXY0spSFJ0CfpR7J9iem6p69dbSnDsO/\\u002B9T5wuUCgYEA3QTvaNm6NHREVbODqZ0U855QPIQkKm7Z3oqM4LkIgpdf1ZLS49yLF\\u002Bw/sP\\u002BeKGP4dXSx6xcanJA8HEi3pS\\u002BR8ovTKpPPPVy2RpMhUD48f17dk6hHebiSMUX9t4j5zfaLi1T3YY7z4AWqY\\u002BZfVNgudFnRJICRo0Nar/dyeisTCDcCgYEAxhroqhD\\u002BFiWwX1CHf2DyR5tBf/gimH53BAv6jmLtIV5AAW1eHb4EtH7MgDTQSEi8ob1HXMuwyTZ2Zhh85oFbA2A\\u002BB0AKWJl/6beW/NhwWtew0/ZFQHe9q16ZqyA5NwAX8YoqQrEfMe7jnVoieDuvSDZL8VGLsH8zhKfOvttPRh8CgYATJ8pYHAa3ZRxHETfoC2U1eBMcK5e21cSsNPXgxCioqNX1fLQqa4Lin\\u002BclQAJFHeT6yRJifa4gw59yFBtWhbjwfI3gss7TUqW5mCba/YngwCgUFBGdyxFgk\\u002BBZd9WutB\\u002BEA\\u002Bks22bnk5Yg8mZwxAvCqcYmk74LmFrTxW52iCUuIQKBgBgm87K4O6ILmkMkmEBpW2Brh0LIx777vBrcMwHlAbANw5Po9458uiofQ2NmDPajF4xIfUjM9JKzdx/fYGrh3my88RMFNb2ziSq/XUMaSChrH33YCn1fm9omwGlillckRccG5zwWSA1YaJuof4dVD3uoUv3qyTMNbwR/SO9v4WxVAoGAHF\\u002BPEs0mr8LRziDkDTx7UvUnxNYGEUYOLu9V7eJnH5qqk/Z9O7AcjcEXCA1l1E5W4XNs0eb\\u002BaRsIgaRdvFEHcGlr0xMQbHZQgPsbPphq5nXBlZRHE3Lf8I1LsUpwu67psFD3B9z0Y7og3K6ENoi0yftjBgz\\u002BUIk60wMFXnKsFDU=\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:20:41.0517148\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0028eba3641498e800623044593be5fc2d174a50a650f6d4050b9c6b1c5e0de1",
+        "Hash": "004e0ba928a4c398cda67dc66ca30a19ef7119e0c534b03088808ac83cbe1d47",
+        "Nonce": 932
+      },
+      {
+        "Index": 11,
+        "Timestamp": "2026-04-08T17:52:33.7267434Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1004,\r\n  \u0022FirstName\u0022: \u0022vaishnavi\u0022,\r\n  \u0022LastName\u0022: \u0022saldur\u0022,\r\n  \u0022Email\u0022: \u0022vs@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u00222345678901\u0022,\r\n  \u0022DateOfBirth\u0022: \u00222003-10-23T23:20:57.575\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022cold , cough, headache\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:22:33.7263239\u002B05:30\u0022\r\n}",
+        "PreviousHash": "004e0ba928a4c398cda67dc66ca30a19ef7119e0c534b03088808ac83cbe1d47",
+        "Hash": "00612dc9c521845d604d4b74e1d68d317b21e8ae54338f2560f51c49c00fb432",
+        "Nonce": 287
+      },
+      {
+        "Index": 12,
+        "Timestamp": "2026-04-08T17:53:35.4263639Z",
+        "Data": "{\r\n  \u0022Id\u0022: 2004,\r\n  \u0022PatientId\u0022: 1004,\r\n  \u0022ServiceDescription\u0022: \u0022blood test\u0022,\r\n  \u0022Amount\u0022: 750,\r\n  \u0022ServiceDate\u0022: \u00222026-04-08T23:23:35.4241672\u002B05:30\u0022,\r\n  \u0022Doctor\u0022: \u0022dr.sarah\u0022,\r\n  \u0022DoctorSignature\u0022: null,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-08T23:23:35.4241698\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00612dc9c521845d604d4b74e1d68d317b21e8ae54338f2560f51c49c00fb432",
+        "Hash": "00c1326c67b88950049adc5659c036890575226ae81ac21bb17ab0781003b1b7",
+        "Nonce": 171
+      },
+      {
+        "Index": 13,
+        "Timestamp": "2026-04-08T18:34:02.7710513Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1005,\r\n  \u0022FirstName\u0022: \u0022sharvari\u0022,\r\n  \u0022LastName\u0022: \u0022sawant\u0022,\r\n  \u0022Email\u0022: \u0022sharu@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u0022000-0000\u0022,\r\n  \u0022DateOfBirth\u0022: \u00222026-04-09T00:04:02.7648501\u002B05:30\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Self Registered\u0022,\r\n  \u0022PasswordHash\u0022: \u0022a4e860a53dff2660f571a564648ed246a8b23b36925dae56e7ff8286d48fed00\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T00:04:02.7651907\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00c1326c67b88950049adc5659c036890575226ae81ac21bb17ab0781003b1b7",
+        "Hash": "00cc6d611865570c7aa576cd386d505469f3e47cdaf582145f2349e72eb45882",
+        "Nonce": 87
+      },
+      {
+        "Index": 14,
+        "Timestamp": "2026-04-09T07:03:53.6142136Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1006,\r\n  \u0022FirstName\u0022: \u0022Rohan\u0022,\r\n  \u0022LastName\u0022: \u0022Raut\u0022,\r\n  \u0022Email\u0022: \u0022Rohan@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u0022000-0000\u0022,\r\n  \u0022DateOfBirth\u0022: \u00222026-04-09T12:33:53.6088969\u002B05:30\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Self Registered\u0022,\r\n  \u0022PasswordHash\u0022: \u00229ebf60103a6b23931c8d4005b99244a80aeef8d61eed08e39392415548ba1641\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T12:33:53.6091011\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00cc6d611865570c7aa576cd386d505469f3e47cdaf582145f2349e72eb45882",
+        "Hash": "002b2d6f448a71f88eacc615eadf12af74987e316f7bffc428911aaa9d15f864",
+        "Nonce": 593
+      },
+      {
+        "Index": 15,
+        "Timestamp": "2026-04-09T07:06:18.9135393Z",
+        "Data": "{\r\n  \u0022Id\u0022: 4001,\r\n  \u0022PatientId\u0022: 1006,\r\n  \u0022DoctorId\u0022: 3004,\r\n  \u0022Notes\u0022: \u0022adv-  dolo\\r\\ncetrizine\u0022,\r\n  \u0022ReportFilePath\u0022: \u0022\u0022,\r\n  \u0022DoctorSignature\u0022: \u0022jsyiO\\u002BZaZvmO2h6fOmJmNsQXRyUQMlNCVvG4DKAEOIPMLTBpM6nTQdogOOgWC0OD8yV7KfZtsqkvd2HqBG7h6QJQ/ylGdNdQL5IAtR45TMwE/Jf9DgtjvmcW0LXuWUvgnLZLaNs4Kv0Eu117o7EV6jSCCI5qRMkpHWLyL7aeLLbu7CAy\\u002BiYToJhHgoxf5oDsNGjNmpfR70Qu\\u002BQ9c04znP5lmC/byWCijS0vTgDSmtnqwRuZSws13mhXCa7vU4fFZPvU97p5f2r9jqtL3HaimZ5TzZqhwlX4v5PPNzB1Mcwa3IoJ5X6LHG7iP9Stdplfa\\u002B006YPdeSsvb070l7x1qOw==\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T12:36:18.7536528\u002B05:30\u0022\r\n}",
+        "PreviousHash": "002b2d6f448a71f88eacc615eadf12af74987e316f7bffc428911aaa9d15f864",
+        "Hash": "0050a3a1961954dc37e9de72c8549e54a0648e00dabb7a9bdea9fa4ca834258e",
+        "Nonce": 415
+      },
+      {
+        "Index": 16,
+        "Timestamp": "2026-04-09T07:28:07.578884Z",
+        "Data": "{\r\n  \u0022Id\u0022: 5001,\r\n  \u0022PatientId\u0022: 1006,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report1.png\u0022,\r\n  \u0022HealthScore\u0022: 57,\r\n  \u0022Suggestions\u0022: \u0022Your health is fair. Consider regular checkups, regular exercise, and improving your diet.\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T12:58:07.5641664\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0050a3a1961954dc37e9de72c8549e54a0648e00dabb7a9bdea9fa4ca834258e",
+        "Hash": "003711ff0ec095386813159fe6045ca933e0abc6853f883050c1df32bd3b9b87",
+        "Nonce": 272
+      },
+      {
+        "Index": 17,
+        "Timestamp": "2026-04-09T07:29:56.83409Z",
+        "Data": "{\r\n  \u0022Id\u0022: 5002,\r\n  \u0022PatientId\u0022: 1006,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report2.webp\u0022,\r\n  \u0022HealthScore\u0022: 47,\r\n  \u0022Suggestions\u0022: \u0022Your health score indicates potential issues. Please consult your doctor for a detailed checkup.\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T12:59:56.8338524\u002B05:30\u0022\r\n}",
+        "PreviousHash": "003711ff0ec095386813159fe6045ca933e0abc6853f883050c1df32bd3b9b87",
+        "Hash": "005ee43ed79acbf34903373b27d262f071294d44196522c3aaceaa9d3ba43aea",
+        "Nonce": 351
+      },
+      {
+        "Index": 18,
+        "Timestamp": "2026-04-09T07:30:48.2052868Z",
+        "Data": "{\r\n  \u0022Id\u0022: 5003,\r\n  \u0022PatientId\u0022: 1006,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report3.webp\u0022,\r\n  \u0022HealthScore\u0022: 49,\r\n  \u0022Suggestions\u0022: \u0022Your health score indicates potential issues. Please consult your doctor for a detailed checkup.\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T13:00:48.2019007\u002B05:30\u0022\r\n}",
+        "PreviousHash": "005ee43ed79acbf34903373b27d262f071294d44196522c3aaceaa9d3ba43aea",
+        "Hash": "00ed2842ca5e0ed55e9ee8f4beb3a4f5c7605360de3e7df2ccf8a065cf5422c2",
+        "Nonce": 73
+      },
+      {
+        "Index": 19,
+        "Timestamp": "2026-04-09T07:31:25.8490849Z",
+        "Data": "{\r\n  \u0022Id\u0022: 5004,\r\n  \u0022PatientId\u0022: 1006,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report4.webp\u0022,\r\n  \u0022HealthScore\u0022: 73,\r\n  \u0022Suggestions\u0022: \u0022Your health is fair. Consider regular checkups, regular exercise, and improving your diet.\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T13:01:25.8489708\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00ed2842ca5e0ed55e9ee8f4beb3a4f5c7605360de3e7df2ccf8a065cf5422c2",
+        "Hash": "002782c28a11db9bc76b152d37bfd7a6992f299ba31e065f543dbacd18e442cb",
+        "Nonce": 151
+      },
+      {
+        "Index": 20,
+        "Timestamp": "2026-04-09T08:37:41.4682042Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1007,\r\n  \u0022FirstName\u0022: \u0022pururaj\u0022,\r\n  \u0022LastName\u0022: \u0022rane\u0022,\r\n  \u0022Email\u0022: \u0022puru@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u0022000-0000\u0022,\r\n  \u0022DateOfBirth\u0022: \u00222026-04-09T14:07:41.4530252\u002B05:30\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Self Registered\u0022,\r\n  \u0022PasswordHash\u0022: \u0022b963a0411fb7880edefc889a42b200bd216553ba457076711a575e68a6a7559a\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T14:07:41.4537083\u002B05:30\u0022\r\n}",
+        "PreviousHash": "002782c28a11db9bc76b152d37bfd7a6992f299ba31e065f543dbacd18e442cb",
+        "Hash": "00a3221a3ee6f8133b9bdd609e22500a23c86dc8e2d30df75811085102c3da04",
+        "Nonce": 230
+      },
+      {
+        "Index": 21,
+        "Timestamp": "2026-04-09T08:38:17.2086006Z",
+        "Data": "{\r\n  \u0022Id\u0022: 5005,\r\n  \u0022PatientId\u0022: 1007,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report1.png\u0022,\r\n  \u0022HealthScore\u0022: 66,\r\n  \u0022Suggestions\u0022: \u0022Your health is fair. Consider regular checkups, regular exercise, and improving your diet.\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T14:08:17.2082211\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00a3221a3ee6f8133b9bdd609e22500a23c86dc8e2d30df75811085102c3da04",
+        "Hash": "00a395f23ce65fa606841bf7cf1904482e7d6cbc82d90dbebd89193e4eb4d998",
+        "Nonce": 382
+      },
+      {
+        "Index": 22,
+        "Timestamp": "2026-04-09T08:40:01.4284154Z",
+        "Data": "{\r\n  \u0022Id\u0022: 4002,\r\n  \u0022PatientId\u0022: 1004,\r\n  \u0022DoctorId\u0022: 3004,\r\n  \u0022Notes\u0022: \u0022asdfghjkl\u0022,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report3.webp\u0022,\r\n  \u0022DoctorSignature\u0022: \u0022lFWZpBvg98ZZb6\\u002BKpZ9H\\u002Bc/o98uedKiHuE26amdM5zURsTD7hK3Gq\\u002BVHg8j\\u002BgXr2w38\\u002B19mig6QfVS/imDX//4iyT0fR6EwphQZA/bQzh8jTbLtKbaZqnIF6ufqeKQ1eBpXhucef6mbdTTUk7X\\u002BpW1m1J/mzY8RkUj6cS7OmOD\\u002Bh8yuOG5aLvu8HE1j0Dm33orulFY5Zmd0bJWC6O9dt/aNQZ1FuRP4PM00Vy1HNTIekRaF4E1B1jR6i5Wp\\u002Bq5muMIQXvgCNWmNljJtfCkiYFvCS5Ir8JMd2CBoj0HktE5QnO0JE2/nfgoYzWUDYKjoEy25IlYq0bZ6Ush1r6xWQRA==\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-09T14:10:01.3009193\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00a395f23ce65fa606841bf7cf1904482e7d6cbc82d90dbebd89193e4eb4d998",
+        "Hash": "0082973e4689ae9c4eba7cfcf7ec9d00dea3472a5f692a50f98278514eb95884",
+        "Nonce": 362
+      },
+      {
+        "Index": 23,
+        "Timestamp": "2026-04-24T05:17:55.1440073Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1008,\r\n  \u0022FirstName\u0022: \u0022sharvari\u0022,\r\n  \u0022LastName\u0022: \u0022sawant\u0022,\r\n  \u0022Email\u0022: \u0022shar123@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u0022123456898\u0022,\r\n  \u0022DateOfBirth\u0022: \u00222012-04-24T10:47:10.055\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022cold cough\u0022,\r\n  \u0022PasswordHash\u0022: \u002203ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-24T10:47:55.0884505\u002B05:30\u0022\r\n}",
+        "PreviousHash": "0082973e4689ae9c4eba7cfcf7ec9d00dea3472a5f692a50f98278514eb95884",
+        "Hash": "000db147ef90c87542030ab653310ade7f1a68f18204770303d84075e3469c8f",
+        "Nonce": 304
+      },
+      {
+        "Index": 24,
+        "Timestamp": "2026-04-24T05:18:50.1503183Z",
+        "Data": "{\r\n  \u0022Id\u0022: 4003,\r\n  \u0022PatientId\u0022: 1004,\r\n  \u0022DoctorId\u0022: 3004,\r\n  \u0022Notes\u0022: \u0022medicalmadvice\u0022,\r\n  \u0022ReportFilePath\u0022: \u0022\u0022,\r\n  \u0022DoctorSignature\u0022: \u0022QLtRgip024q9pqsPGP6hvzygHlZQJ14uWtZMVhO7f3K20chUVky5v04TAb0fW1GWdsEgFYM3AXxC9Cie5ve6TruVkRkQToCvCuAwPqZKRudnytONLhwBU4Mh4IE6aA2665frzVgISd9J/7BJExaoFH0F6XHzCaPkbEK2zB0GmQkr7P6Nys7L/W5daUqRHpJknSl8GmbEups/C6otstA6DAp9on6tbhCRAEV\\u002BSlutUkfEdLuZww8ebMUj\\u002BwkUYYRRyD9YD1LGepaf3N6jsdjusKR0rE\\u002B4NbUt8MNNFyqBYCM3SOAITmxFKITpbQEQ3lpvOMBY2kapVyBxtWdoNaoSHA==\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-24T10:48:50.0705767\u002B05:30\u0022\r\n}",
+        "PreviousHash": "000db147ef90c87542030ab653310ade7f1a68f18204770303d84075e3469c8f",
+        "Hash": "00474cdb59978542af85734a77e104d6a51b2cb9b9b19f50af28ca3a3f4f0f5d",
+        "Nonce": 15
+      },
+      {
+        "Index": 25,
+        "Timestamp": "2026-04-24T05:19:52.6797561Z",
+        "Data": "{\r\n  \u0022Id\u0022: 1009,\r\n  \u0022FirstName\u0022: \u0022sneha\u0022,\r\n  \u0022LastName\u0022: \u0022jadhav\u0022,\r\n  \u0022Email\u0022: \u0022sneha@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u0022000-0000\u0022,\r\n  \u0022DateOfBirth\u0022: \u00222026-04-24T10:49:52.673993\u002B05:30\u0022,\r\n  \u0022MedicalHistory\u0022: \u0022Self Registered\u0022,\r\n  \u0022PasswordHash\u0022: \u00225994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-24T10:49:52.6742366\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00474cdb59978542af85734a77e104d6a51b2cb9b9b19f50af28ca3a3f4f0f5d",
+        "Hash": "00c8c8d2039b8379b7751b510afdbc99af19b65331ea2854affb311ed268de82",
+        "Nonce": 246
+      },
+      {
+        "Index": 26,
+        "Timestamp": "2026-04-24T05:22:22.8893919Z",
+        "Data": "{\r\n  \u0022Id\u0022: 5006,\r\n  \u0022PatientId\u0022: 1009,\r\n  \u0022ReportFilePath\u0022: \u0022C:\\\\Users\\\\DELL\\\\Downloads\\\\report2.webp\u0022,\r\n  \u0022HealthScore\u0022: 57,\r\n  \u0022Suggestions\u0022: \u0022Your health is fair. Consider regular checkups, regular exercise, and improving your diet.\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-24T10:52:22.8889957\u002B05:30\u0022\r\n}",
+        "PreviousHash": "00c8c8d2039b8379b7751b510afdbc99af19b65331ea2854affb311ed268de82",
+        "Hash": "002c6e4ff20a1518e8a6a445b5e7e54d38af534ae0ae632463794f34b15573db",
+        "Nonce": 145
+      },
+      {
+        "Index": 27,
+        "Timestamp": "2026-04-24T05:24:14.4916757Z",
+        "Data": "{\r\n  \u0022Id\u0022: 3005,\r\n  \u0022FirstName\u0022: \u0022Sayoj\u0022,\r\n  \u0022LastName\u0022: \u0022rane\u0022,\r\n  \u0022Specialty\u0022: \u0022General\u0022,\r\n  \u0022LicenseNumber\u0022: \u0022PENDING\u0022,\r\n  \u0022Email\u0022: \u0022sayoj@gmail.com\u0022,\r\n  \u0022Phone\u0022: \u0022000-0000\u0022,\r\n  \u0022YearsOfExperience\u0022: 0,\r\n  \u0022PublicKey\u0022: \u0022MIIBCgKCAQEAwWeRXU14GI0M8OWYrR9Rti7FYo4/wEbAT3cSoReooNyuFk2j0ql3vrVNLWZN6YsUytOVgga0VkH\\u002BPGYNMGq8CzSRKMDvIlub6ToLasWk42Ktx7QVwYf3ObSNtI/kdH\\u002BdoMIweiXD0acLgkBxGUO\\u002Bj8s4Nt7qWnmi7gUFd7n8\\u002BAeafigycZWtnG2\\u002BszB6oNr\\u002BV0rpH1iUfN/hOlUZbUmshHyq0ZniGd9H6SPKNgPYhLzfZWQDgxIqKS4u/ZPZDvZF1x\\u002BIMSX9YzN\\u002BCLdafwp0Fvefq5PVhd01RrUOm89JGOlqclR/dfRaAZloB3IWHK8UbdgpzJA8yE74rbpv84EZEQIDAQAB\u0022,\r\n  \u0022PrivateKey\u0022: \u0022MIIEpAIBAAKCAQEAwWeRXU14GI0M8OWYrR9Rti7FYo4/wEbAT3cSoReooNyuFk2j0ql3vrVNLWZN6YsUytOVgga0VkH\\u002BPGYNMGq8CzSRKMDvIlub6ToLasWk42Ktx7QVwYf3ObSNtI/kdH\\u002BdoMIweiXD0acLgkBxGUO\\u002Bj8s4Nt7qWnmi7gUFd7n8\\u002BAeafigycZWtnG2\\u002BszB6oNr\\u002BV0rpH1iUfN/hOlUZbUmshHyq0ZniGd9H6SPKNgPYhLzfZWQDgxIqKS4u/ZPZDvZF1x\\u002BIMSX9YzN\\u002BCLdafwp0Fvefq5PVhd01RrUOm89JGOlqclR/dfRaAZloB3IWHK8UbdgpzJA8yE74rbpv84EZEQIDAQABAoIBAAEQuftClvvDoyOckCe7\\u002BW5AebPeRrmfaiXF6SNcBwDD1m2nBdT\\u002BO/uf8gni\\u002B2Di9D1dxwANW2byPB1HDqGKpPiG1Jnd3jNZP9WcDT4MUqkx/PURp\\u002BEGB7WYqgMpm7\\u002BMiGi/SRcTKC36dpTEGBtkhSMzol6jAbV34A7hljMfoiYXmigVcCMhtlUnVBzLMYIcJShHVp23hvi6FNMlGcUPrkFZoDzKTMHz00zALA9dJKw9oze8AmytzYwCzQUOqdnjys\\u002BsZuPgBwkfiS1joyXf8Og9pRz5rjuYzQVo6ncJVU9cc5J9W\\u002BFusw3BYXkpaxF/osPbXvEEfnwg3AVaOW4LnsUCgYEAwqjKYFN4Vc07icOxo1pAgC3a4Se8RZNP\\u002BEbthqNteZRE6QVvJzvpbTtOO\\u002BRbUL9Lksz/duj8M11TAcJdiQPFD5jSdb/9EsPlNZHmyQT3pKTOMspo9s7ZCNUm8Klfg9Mtw4yn8zQ3KGmCai0WmHt\\u002BUofRkiHClJwohScKSg0UZ48CgYEA/lmN4rumlk8U8Xr6ufxjswwC5eOnKpDhx3Xwf4bhpcwixndl6MhFzuyc9Xk54NnJneH7e82xGxgyYRll49ykTgYgtKOROTrpXzW0h\\u002BUXOEUYJ6cqA2S7Zycj1aX\\u002BD/LuweLi46EP0YmZT7qF4EJgFTpRMfwLtH7gI/O4z\\u002BcZJV8CgYEAtQRhrdHxRVjk1Oe2eUGkWY5KzLY2zjx/UVIj7\\u002BBqHXVT352\\u002BD64XFAziY6\\u002Bnex9pF8qqhdmDLgDLAAfPE2r\\u002BBdMHY5h1rs2ciIR1KNoFsIXReknf8iPIj/4niAT5XY00MXTLec5EvL/hFvt217V/cx/6MvpSCABvbeMwHkyrfOECgYAfSej4YVkm2GedJSG\\u002By1uAZRPeL9kalWQQ42NIbNFJUgldHMb\\u002BkdR0lgrg7569GE2DDI\\u002BhNTZ6PMnFxBgSpcvYhUx0rEJrJeIbgkHJDdeDZoyIJDo43KVpFRmFaLwOPjY8x6pdkiyd/C1N74YUhlXHhrsCSR0vgQQVqB\\u002BuA6HGRQKBgQCrrzzR\\u002BikV3ivgAJtCrzJN54babiBBbGfital9IdvCsLLJrRllLXNQzgUHaSyoQzRey1nFAgI0\\u002BaRmC2Ebj6RilZ8lS\\u002BduVqoWcIX9oP7H1CSXZWoyGl5\\u002BZfgps2ZlhvKb9kTAis6YEgGjIXtx\\u002BxBCVStyvCDbTqDWncRC/VPDjg==\u0022,\r\n  \u0022PasswordHash\u0022: \u00229181771b75fbbbaa4f93f0020a476a3d18f3b98de4ab32e4f83d4d0a1a05741f\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-24T10:54:14.4865893\u002B05:30\u0022\r\n}",
+        "PreviousHash": "002c6e4ff20a1518e8a6a445b5e7e54d38af534ae0ae632463794f34b15573db",
+        "Hash": "008e9259783d920b190ff7166d64963f9ce90e5f344313e88b82b1780e606e6c",
+        "Nonce": 465
+      },
+      {
+        "Index": 28,
+        "Timestamp": "2026-04-24T05:25:19.6522421Z",
+        "Data": "{\r\n  \u0022Id\u0022: 4004,\r\n  \u0022PatientId\u0022: 1004,\r\n  \u0022DoctorId\u0022: 3005,\r\n  \u0022Notes\u0022: \u0022asdtyui\u0022,\r\n  \u0022ReportFilePath\u0022: \u0022\u0022,\r\n  \u0022DoctorSignature\u0022: \u0022VIM7lJdGJVjKEJZKMU8DQzqpiOLqAcWbZ9YG/P4BXf\\u002BUUDpVHyKSbz5KFPfOA2GiMAZR6KmrmUtgOIGgpmHb3i6lyw\\u002B64Iwr2cjIK0Qc/VYwukX2Ruug/ACITV43vulbfHvVNfHWnivQ3WSeT/DvreVtOZh4xvTt6fFfv2Wli2/TCev/UqqvSMws7KSZGuDtKXrqQFVE4QfazJ\\u002B5Yb18XXKTlbVmV633NNZnOP01cnRd9BhFObVzDoxg12rXXOLJ2WuoFOd\\u002Biht\\u002BGyjtjzc11uiUbqnanLJVK7TIHAxYPS/KtGfu0Pir3kUWJx9FjvGWsDk/L4lqH67nmKqNu5BllQ==\u0022,\r\n  \u0022BlockchainHash\u0022: null,\r\n  \u0022CreatedDate\u0022: \u00222026-04-24T10:55:19.6418443\u002B05:30\u0022\r\n}",
+        "PreviousHash": "008e9259783d920b190ff7166d64963f9ce90e5f344313e88b82b1780e606e6c",
+        "Hash": "0029f1fcd757ee207d4d1c6b66069be6d8a5ea16ed4b94d264c25a213ab73de7",
+        "Nonce": 1
+      }
+    ],
+    "Difficulty": 2
+  },
+  "Patients": [
+    {
+      "Id": 1001,
+      "FirstName": "John",
+      "LastName": "Doe",
+      "Email": "john.doe@email.com",
+      "Phone": "555-0101",
+      "DateOfBirth": "1985-03-15T00:00:00",
+      "MedicalHistory": "Hypertension, Diabetes",
+      "PasswordHash": null,
+      "BlockchainHash": "0053c2657f6601c3842d7f4eff409e8b0cc2a8e18d7dd7b405ecd9b7f2cc0003",
+      "CreatedDate": "2026-04-08T23:17:53.2819543+05:30"
+    },
+    {
+      "Id": 1002,
+      "FirstName": "Jane",
+      "LastName": "Smith",
+      "Email": "jane.smith@email.com",
+      "Phone": "555-0102",
+      "DateOfBirth": "1990-07-22T00:00:00",
+      "MedicalHistory": "Asthma",
+      "PasswordHash": null,
+      "BlockchainHash": "0041d15a81666f60eee633d57ca5387a0c77287b24de131a80b0c6f95f15c43f",
+      "CreatedDate": "2026-04-08T23:17:53.3145051+05:30"
+    },
+    {
+      "Id": 1003,
+      "FirstName": "Michael",
+      "LastName": "Johnson",
+      "Email": "m.johnson@email.com",
+      "Phone": "555-0103",
+      "DateOfBirth": "1978-11-08T00:00:00",
+      "MedicalHistory": "Heart Surgery",
+      "PasswordHash": null,
+      "BlockchainHash": "00ddae408b071b91829ed16bf0fdeb5c51f5e5bd8bb210af4ead5f1a0ce9e3b7",
+      "CreatedDate": "2026-04-08T23:17:53.31538+05:30"
+    },
+    {
+      "Id": 1004,
+      "FirstName": "vaishnavi",
+      "LastName": "saldur",
+      "Email": "vs@gmail.com",
+      "Phone": "2345678901",
+      "DateOfBirth": "2003-10-23T23:20:57.575",
+      "MedicalHistory": "cold , cough, headache",
+      "PasswordHash": null,
+      "BlockchainHash": "00612dc9c521845d604d4b74e1d68d317b21e8ae54338f2560f51c49c00fb432",
+      "CreatedDate": "2026-04-08T23:22:33.7263239+05:30"
+    },
+    {
+      "Id": 1005,
+      "FirstName": "sharvari",
+      "LastName": "sawant",
+      "Email": "sharu@gmail.com",
+      "Phone": "000-0000",
+      "DateOfBirth": "2026-04-09T00:04:02.7648501+05:30",
+      "MedicalHistory": "Self Registered",
+      "PasswordHash": "a4e860a53dff2660f571a564648ed246a8b23b36925dae56e7ff8286d48fed00",
+      "BlockchainHash": "00cc6d611865570c7aa576cd386d505469f3e47cdaf582145f2349e72eb45882",
+      "CreatedDate": "2026-04-09T00:04:02.7651907+05:30"
+    },
+    {
+      "Id": 1006,
+      "FirstName": "Rohan",
+      "LastName": "Raut",
+      "Email": "Rohan@gmail.com",
+      "Phone": "000-0000",
+      "DateOfBirth": "2026-04-09T12:33:53.6088969+05:30",
+      "MedicalHistory": "Self Registered",
+      "PasswordHash": "9ebf60103a6b23931c8d4005b99244a80aeef8d61eed08e39392415548ba1641",
+      "BlockchainHash": "002b2d6f448a71f88eacc615eadf12af74987e316f7bffc428911aaa9d15f864",
+      "CreatedDate": "2026-04-09T12:33:53.6091011+05:30"
+    },
+    {
+      "Id": 1007,
+      "FirstName": "pururaj",
+      "LastName": "rane",
+      "Email": "puru@gmail.com",
+      "Phone": "000-0000",
+      "DateOfBirth": "2026-04-09T14:07:41.4530252+05:30",
+      "MedicalHistory": "Self Registered",
+      "PasswordHash": "b963a0411fb7880edefc889a42b200bd216553ba457076711a575e68a6a7559a",
+      "BlockchainHash": "00a3221a3ee6f8133b9bdd609e22500a23c86dc8e2d30df75811085102c3da04",
+      "CreatedDate": "2026-04-09T14:07:41.4537083+05:30"
+    },
+    {
+      "Id": 1008,
+      "FirstName": "sharvari",
+      "LastName": "sawant",
+      "Email": "shar123@gmail.com",
+      "Phone": "123456898",
+      "DateOfBirth": "2012-04-24T10:47:10.055",
+      "MedicalHistory": "cold cough",
+      "PasswordHash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "BlockchainHash": "000db147ef90c87542030ab653310ade7f1a68f18204770303d84075e3469c8f",
+      "CreatedDate": "2026-04-24T10:47:55.0884505+05:30"
+    },
+    {
+      "Id": 1009,
+      "FirstName": "sneha",
+      "LastName": "jadhav",
+      "Email": "sneha@gmail.com",
+      "Phone": "000-0000",
+      "DateOfBirth": "2026-04-24T10:49:52.673993+05:30",
+      "MedicalHistory": "Self Registered",
+      "PasswordHash": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+      "BlockchainHash": "00c8c8d2039b8379b7751b510afdbc99af19b65331ea2854affb311ed268de82",
+      "CreatedDate": "2026-04-24T10:49:52.6742366+05:30"
+    }
+  ],
+  "Doctors": [
+    {
+      "Id": 3001,
+      "FirstName": "Sarah",
+      "LastName": "Mitchell",
+      "Specialty": "General Practice",
+      "LicenseNumber": "LIC-78901",
+      "Email": "s.mitchell@clinic.com",
+      "Phone": "555-0201",
+      "YearsOfExperience": 12,
+      "PublicKey": "MIIBCgKCAQEAyyMykFPZUZT2\u002B4eY1tG3Q36ZeONpZmIf6GxHOAmLrwJCFx2iG8jKH2PHn5GeQ/1mpNHbpu20j1DsTtL0WyIfmVTiDdz\u002BKsvJ9U4E7Uv8OWWi/AtC\u002BwlHXVNX5KtAXY80T/wByh2LsU2y1dV/kO5tBFkLq9F4S2Sq7GvOrkbF8e\u002BazgBcpGOQXTPvLXQhf4b45DUSvQktpBSvDm7Hv93Hj\u002BHTWIIRKdG8h9VUCiuYt/Z1YqxBFaBUyYAPDfDtZhPDiMUO345r4xe9rYHCMA1pYoNsQjen9DobAGZ6VoZE1h9e\u002BCJINEGT1Ph5FNfGY1dHdjKcMdeqzJQtf0a8RM1myQIDAQAB",
+      "PrivateKey": "MIIEowIBAAKCAQEAyyMykFPZUZT2\u002B4eY1tG3Q36ZeONpZmIf6GxHOAmLrwJCFx2iG8jKH2PHn5GeQ/1mpNHbpu20j1DsTtL0WyIfmVTiDdz\u002BKsvJ9U4E7Uv8OWWi/AtC\u002BwlHXVNX5KtAXY80T/wByh2LsU2y1dV/kO5tBFkLq9F4S2Sq7GvOrkbF8e\u002BazgBcpGOQXTPvLXQhf4b45DUSvQktpBSvDm7Hv93Hj\u002BHTWIIRKdG8h9VUCiuYt/Z1YqxBFaBUyYAPDfDtZhPDiMUO345r4xe9rYHCMA1pYoNsQjen9DobAGZ6VoZE1h9e\u002BCJINEGT1Ph5FNfGY1dHdjKcMdeqzJQtf0a8RM1myQIDAQABAoIBAANJGnRDJuyu4B/JXat70N8CmTDfXMEPLTzxI2XAocW\u002B35rIG\u002BsfIEXJs1zdWhX3b0WTL15P0e/Pe0L7HoCq2J/\u002BQ3m97U575VRWYrYD2JyFDFHPTNIKoGDeDDnimzPoMQxqIw1F1RCVFSNoRJvvf0vmtM2eobd2dV1FkR44ftMe6ZlQbdu/GUYaYVsJi9OhUC2iE3WB0o\u002BhMw3I5pK98p2zQNBZsSHGrpbB4KKU9z1gj4h3sd3MmiGjrz\u002BKMR8GgH1kY9flfDJRaWcD3IaW1NyAmhvbH6Y7MxJdK9rNkHB9XaL5hMkG7Oj9fRJ7ToJKOPojrESe/wZSKWgu3ltKJ5ECgYEA8\u002B\u002BWAXBOoQaBWgIIiwHRqD0yYiJD4PRSFZBCjgT5zgvKyCcFce0w6w5sHyCAG2Gx2XyIRWLfrYVVGagClnY9WOxYeE/XMgEZae3bgORH7qv0Ouguo\u002BWAQU9RzhgXPZmgI66V9rNAueIauK7mfzzQoxy\u002B639k7WQpgGEmr2czTqsCgYEA1S8SpYvCk0ZbxSEPH2JiSDZn3C1Mh0OfLJNvwv5jKecj9glGKnmIlEQqj5wAD5ve9IawdgYzoO3AeuYQ9RK0uOK7gT1IG/uwJUaW6MtxkRfGl6QfWqx32Fkc1NLcX52hftPlQHdprn9UE3wR4kwGVgNRTCh7hQ9BM8vyCHrxUFsCgYATUGP7Jy5Cl6ZEPyb4AqPcA0Rq\u002BrWPKSkapfpvDjvNMafToytOMu6Nne23pTYfdOPFCZQskkCNl6H\u002BTwwtZ51B3iy/EetC/U1K0tdvZCPB5QGIbHvM5E38XdBnVgb5DKHeUWN0TgsQ7LMa7lY3utP2Jj\u002BDm\u002Bmc1jJnBMowVyZ70wKBgGzKDNX2MGE/sm0ypaj6Z/U57l5pr3gHhh8VTh9P\u002BgLUNYHE0c2zH4OqFZ4bmdxdSrW2Vi6kk4w4R9Vvuo\u002BV8Cu5aL5XK4k8M3OSRkieKWJFo86WrnlzMeVx9EiXImaY5mT2dTMkvQWTbLBUzDuTWFhkcQRQVFhepINuPCEfvC2pAoGBAMpcpFoQsojdwYoP9\u002Btl74sW6irgaZffZ681sid5sFhdxjJjEdHnEinq3kFAKLG4r73MoBuxvz4JuK7Ze7PZmaQwr1ZK7zAIyXG00se35n6NcEp7YaicQUx9MSm5\u002BKbnylqu63HBPS2H5B/GH4ot1SiBeNAh6HTcNcAd4StfKBd3",
+      "PasswordHash": null,
+      "BlockchainHash": "0065086eca3936045d91fb1dbd9809b446f3835aab793b138b2fc562bb001473",
+      "CreatedDate": "2026-04-08T23:17:53.500004+05:30"
+    },
+    {
+      "Id": 3002,
+      "FirstName": "Michael",
+      "LastName": "Chen",
+      "Specialty": "Radiology",
+      "LicenseNumber": "LIC-45678",
+      "Email": "m.chen@clinic.com",
+      "Phone": "555-0202",
+      "YearsOfExperience": 8,
+      "PublicKey": "MIIBCgKCAQEA2feST792gyL4t09LZKAUm0jut\u002BEQKmy7lieHFZpXbCf9vLrti87PG/R1ilSMa\u002By9blL3B8vD5Q0vT0PoxmIRm1mj8ID9lDgXuqw2qbY7REcdlNoCFfEC2nij/67nrQyCH5xOZXRxbFdCqzj/dALWH3UkbsRu05fGXPDB0pU1pwsoZGYwb5UdyZw6zvXgR0kwVDifeTzl9cvoyKt2XPtw9lLM8iUuJioBV3Do4\u002BOSZHyAXr\u002BPJasELMxgiPPOTGiqXGmL9j2axfoG3TOE20BPpMPhp7qFTeh9TNeM\u002B2Mb6dtZbcbCEd6VIMz0IGyw4VrkWFia3rv1I1lKg7qI4QT5LQIDAQAB",
+      "PrivateKey": "MIIEpAIBAAKCAQEA2feST792gyL4t09LZKAUm0jut\u002BEQKmy7lieHFZpXbCf9vLrti87PG/R1ilSMa\u002By9blL3B8vD5Q0vT0PoxmIRm1mj8ID9lDgXuqw2qbY7REcdlNoCFfEC2nij/67nrQyCH5xOZXRxbFdCqzj/dALWH3UkbsRu05fGXPDB0pU1pwsoZGYwb5UdyZw6zvXgR0kwVDifeTzl9cvoyKt2XPtw9lLM8iUuJioBV3Do4\u002BOSZHyAXr\u002BPJasELMxgiPPOTGiqXGmL9j2axfoG3TOE20BPpMPhp7qFTeh9TNeM\u002B2Mb6dtZbcbCEd6VIMz0IGyw4VrkWFia3rv1I1lKg7qI4QT5LQIDAQABAoIBAQCfAZTxqknJVny8NRNZ39HIikbjS0Mgv9uEqWdJIiO\u002BWdonkPHzuLWrvgT1GcKqhLSYQ9vECyjn8ltd5rtr5WTUwGrw6xiRxO3Clxj1a2QG5h41VWiKGxyqxbFVt4F44xQV/U/PgUew8mNHRzhLqDoODsW6LIBwyVrCuDuc5I6UQR3PKTA4S971aGdF0RZT5fXpdG5WuXazsZlCr7wOFv4rjEY9Jzu\u002B2cn0a2iSvx8B0Ho5ZCxhWq\u002Bnkfn7b5BvLuHBJ8mxKMXQEFtp/EPvpo6j\u002B/O2ai3ESvmzmL1DVRTGxSH3qzuaMliJRkuh/oEkiB4a5574ddEeB6xJLrKFHK/9AoGBAOhMiSBxhoV9THt9x7q\u002BTp8zTRsAvkhSFxDX\u002BZWuWU\u002BdxMBSiztDfV1qfCne4Te83yJp4iY8DJgmWkLWP3wMKlMEKUjNPF2GpZudRSfVWtkenFW14i7HGXtt02410UZYns2c5mz6g4XxQofk1KAKs7Jr6FJ974HHErYnzyZjSBCrAoGBAPA0ssI\u002B7DIBxIMoE3wvFsE3ZZ11v6wg177MdGRHW62IaYriMcp1HDdM3c00A4ytmp1RlA7NRsAaNNRF5SlivIYMNlSOxG0/S/Ye2LRLHPZXfbA5zSKW49Y\u002BbDcU2T\u002Bd5Taf6ZKzDYfp2HpV2ji8WCg4ikvWN2E0JM\u002B8yPYago2HAoGAU90ttFTH5/FwZzTlonmKENeIgrMl/x4DzcTrCirDe4bNvVEPivm2jL8gzEz2qhS5ycbIKl2LfnJ6K58FlFcgAJCEBxBxNqKhryh8CwFvpuryLc9YNOMURAdGSYeMYgUkb76xQa6/RN/w0Pa//HdgoI1sdjuY\u002BBVSoAiHNKirH7kCgYEAhflOjsrboFSeD20l2QjGj0PfmEBZhJ7Y1mFgtaGbP6GrBDx\u002B\u002BuXws\u002BNafp55MFiPuRkMFGloAbNcLd1CIKAieD2NfAIZCrnYG1E/GugeIkPQJZ9Hi/hO4Wr1no8xUKs3cg0lEJ5veJP0Gt\u002BRlD1wihZnBD9ZqgyUT42DJMjKcjcCgYBONma7Jg0ADb3XB/lbsnGYPidGYKLQHwe4ncqTcm\u002BZM6drtfbtlINk35pmrXftQVgkIx8ly1xuhha/ko2HXutN1zvNcBPOBqZsLWvRyVOaTiwLn7QMF7OaC4Qh8s3mcGjFBPYNOvbvEanZDhb\u002BPZ\u002BUI5g7sdRZP62cdKDZit0GFQ==",
+      "PasswordHash": null,
+      "BlockchainHash": "005e282ce9d6672c4b8bbc2105ac179b2aa15a4d86ba5375ec1149ea989489a8",
+      "CreatedDate": "2026-04-08T23:17:53.5684396+05:30"
+    },
+    {
+      "Id": 3003,
+      "FirstName": "Robert",
+      "LastName": "Hayes",
+      "Specialty": "Cardiology",
+      "LicenseNumber": "LIC-12345",
+      "Email": "r.hayes@clinic.com",
+      "Phone": "555-0203",
+      "YearsOfExperience": 20,
+      "PublicKey": "MIIBCgKCAQEAzN7T0yCptI0ThVOeKI5K\u002BupDnSDQx866ulZX2zPVc97ifwPCQ/w5IrUaqOhZXYBMn1MQISj\u002BQAtXPRPBk1dRQ7e3bDFV7ZvSYT5BDJgIsmMqWZrgguyiRBW9LYLKWe8PvQilZ/N0tbMqJEwSTs/GPQpeOH9lHqGgpYjj8AjmY382YD66TGibBIlD\u002BiFP2N8EVy7k3i9tfYAp605yWo5EJHFIkcbbQlE1hUxGT2mFBGe13xD9GoFizPahZzBl2OjzxTotfqB9r6SuvNYkb082H\u002B2Awe7Ax0QIWuzymDT997uZIW25wlcjfdMIAeTOB5tnMMCNS6pei\u002Bri/Z/tmeNMPQIDAQAB",
+      "PrivateKey": "MIIEogIBAAKCAQEAzN7T0yCptI0ThVOeKI5K\u002BupDnSDQx866ulZX2zPVc97ifwPCQ/w5IrUaqOhZXYBMn1MQISj\u002BQAtXPRPBk1dRQ7e3bDFV7ZvSYT5BDJgIsmMqWZrgguyiRBW9LYLKWe8PvQilZ/N0tbMqJEwSTs/GPQpeOH9lHqGgpYjj8AjmY382YD66TGibBIlD\u002BiFP2N8EVy7k3i9tfYAp605yWo5EJHFIkcbbQlE1hUxGT2mFBGe13xD9GoFizPahZzBl2OjzxTotfqB9r6SuvNYkb082H\u002B2Awe7Ax0QIWuzymDT997uZIW25wlcjfdMIAeTOB5tnMMCNS6pei\u002Bri/Z/tmeNMPQIDAQABAoIBAA8GEDadYJSS\u002B\u002Bl9Fk4XETyRTWAKdgURDfR4PH0gsfiLUcTKu8ZMiswWx9u3HkaTEAtnBfnIjcyYiE88UafCcX0rzdGrVIfWM3laHV8VDx4103c6ulgfjk674WGjA7/QnjDYn3ieC\u002BL/Ponm4jjRV9JGHl66SOoUJDm/bie\u002BH1cQbXL2pTASGSEzU6yUBenTjfr2XCD4fkzpjvTYoa/bVv4lVnOjrSQubjVNKGLfdU0xii/OMsmwCGFHjFrwr8MQEmLG2\u002B2Fri3kn8SQ9JV5WDX2TkOC0Jw2cmiuY1bwhzzP1/nSmpGeCdk7/3DQLikvpIgSY2XVN\u002B12Bbq7yLZ8GukCgYEA\u002BILT\u002B\u002Br67pB6sk/8uk5DXrPXMoQ6kE/gW\u002B\u002BstyENVZmiRMkEArsqN9hz1zi5RaGs0HVIVfP8FP9nxIxaFyMkZgA1PHLKGrpGpWcbKimbAAi\u002BUKY\u002BGccx9a7yqJcPrEzm9qDeys6cOSiLOFZoEfv14W7HQSnck5pw16EMuZSdxN8CgYEA0wtT7/yvjc8eZVoLvFPgzCz3OcqHfi6XLrGc6LA72lQIZ43XXX1Eet3HMTDnbDOY8emafgjcVpNJve8hKcGaE4fNgbLL2wtggTprVfmJS4ptEmUkBYwbGF1QQrCBx9kddjO3gHcNuGhbsm\u002B9/NoDLjPPI2yqAp/EqTQ5iA\u002BrFmMCgYBF6GfBwkR8v\u002BAEMUQjFMkW5vhumYvv9MhklHO9wGqD3ggr2XBrZENoGlfb/3T/BZAbxCJpK42KSp7iR6lAQP6IQx62toPsKOKevPaDUdjslYkUHu/xSHvhZSmWC4i5K5j9YBvMaXrBCYrAem4kQQDWPdeHmUMXsqZzwjZWLlyDeQKBgH1NaX3Amn7o7VQhvXwIlRzEydiPLhk2El8P52ikUjUT1ZWeOrNwT7tfeAf10EGG9RUUrLyOCDyC4LKbiyYeo5ta8yJBhRW90IOJqvb13JV0T8QvNs7wW5oAtUmTQMrmVr66gAYPKZ9GnsL342aADoldC2wt9VbvgzUvI8VsABmfAoGAPp7tW6JcIiMXdUt9vwgGAO0Haqo6eaWbiakTqzFBBDXTABmNRhYVh64MlFQDyF5xkAMvx/ngYZyc7xaeQHmDsCINjfruH\u002BGKCzeaiQCrIDHuJDQon71I2uAWpu43sV9faqcXnDxSM2GBqe8yu9GfLtTB0KmaG4nU7i7euELYuhk=",
+      "PasswordHash": null,
+      "BlockchainHash": "0028eba3641498e800623044593be5fc2d174a50a650f6d4050b9c6b1c5e0de1",
+      "CreatedDate": "2026-04-08T23:17:53.6481885+05:30"
+    },
+    {
+      "Id": 3004,
+      "FirstName": "samiksha",
+      "LastName": "sawant",
+      "Specialty": "gynac",
+      "LicenseNumber": "123-123",
+      "Email": "sam@gmail.com",
+      "Phone": "9137073964",
+      "YearsOfExperience": 5,
+      "PublicKey": "MIIBCgKCAQEAqwkMirX1z2ekDGKHWDD0hM9Oi0zg/Rx7\u002B8NhyS1G5j6hErViVRS0g0CIEbM6eAAibmUUjavcyXApDVylFDQD2UxN9ltP\u002BmTx9K0U9aXZrgdHtlePbaTyOlBRrNTF9AXftbiIeYtn3TrYGAWMFxSHgJ10MW0n84NTe5pPBOKCKMEJVrzd0WQTyKTv30Br5oHbfnJi1FsTXApBqqH8WthXthJNeefuUmrDdtwGMI5X4CEfrvUMRsItTjJdU5vTssvPNsi5QT9pyGvAc89GnEBffRqpjzNBJUcRx4yhvWhu/6SOPSlr2g5LS4Z33RiamVLi4itEZpEQC1TPbjJLAYYIqQIDAQAB",
+      "PrivateKey": "MIIEogIBAAKCAQEAqwkMirX1z2ekDGKHWDD0hM9Oi0zg/Rx7\u002B8NhyS1G5j6hErViVRS0g0CIEbM6eAAibmUUjavcyXApDVylFDQD2UxN9ltP\u002BmTx9K0U9aXZrgdHtlePbaTyOlBRrNTF9AXftbiIeYtn3TrYGAWMFxSHgJ10MW0n84NTe5pPBOKCKMEJVrzd0WQTyKTv30Br5oHbfnJi1FsTXApBqqH8WthXthJNeefuUmrDdtwGMI5X4CEfrvUMRsItTjJdU5vTssvPNsi5QT9pyGvAc89GnEBffRqpjzNBJUcRx4yhvWhu/6SOPSlr2g5LS4Z33RiamVLi4itEZpEQC1TPbjJLAYYIqQIDAQABAoIBAFiT3if0ZrKcdUxotrmI2QnzJzVjgl3zo45WuMzsovxZUSgUQjHYAEi9YfrwvIYrY6mStdtNN5IngUtHQMM\u002B0QN3ziSZU8lVAC38eY9i7mJ/qLcZj9F0DHMA59u/cimX5S0CvcNc3FSpxgJi1ROa8TY91VBHvNoTmGe6GdRozon13iTtxttB\u002BnYwlLq0Uct\u002BvoQNaHjTRHijjkcmHSKFXBx96zfL8bqiLzGx2BcfGqj5\u002BUdpSGORCfL111mU/ajiVdypQfz5MIN8dAWjvWRdazeHKhtM0zYI1T8ejiWUKC8zm1/8XXY0spSFJ0CfpR7J9iem6p69dbSnDsO/\u002B9T5wuUCgYEA3QTvaNm6NHREVbODqZ0U855QPIQkKm7Z3oqM4LkIgpdf1ZLS49yLF\u002Bw/sP\u002BeKGP4dXSx6xcanJA8HEi3pS\u002BR8ovTKpPPPVy2RpMhUD48f17dk6hHebiSMUX9t4j5zfaLi1T3YY7z4AWqY\u002BZfVNgudFnRJICRo0Nar/dyeisTCDcCgYEAxhroqhD\u002BFiWwX1CHf2DyR5tBf/gimH53BAv6jmLtIV5AAW1eHb4EtH7MgDTQSEi8ob1HXMuwyTZ2Zhh85oFbA2A\u002BB0AKWJl/6beW/NhwWtew0/ZFQHe9q16ZqyA5NwAX8YoqQrEfMe7jnVoieDuvSDZL8VGLsH8zhKfOvttPRh8CgYATJ8pYHAa3ZRxHETfoC2U1eBMcK5e21cSsNPXgxCioqNX1fLQqa4Lin\u002BclQAJFHeT6yRJifa4gw59yFBtWhbjwfI3gss7TUqW5mCba/YngwCgUFBGdyxFgk\u002BBZd9WutB\u002BEA\u002Bks22bnk5Yg8mZwxAvCqcYmk74LmFrTxW52iCUuIQKBgBgm87K4O6ILmkMkmEBpW2Brh0LIx777vBrcMwHlAbANw5Po9458uiofQ2NmDPajF4xIfUjM9JKzdx/fYGrh3my88RMFNb2ziSq/XUMaSChrH33YCn1fm9omwGlillckRccG5zwWSA1YaJuof4dVD3uoUv3qyTMNbwR/SO9v4WxVAoGAHF\u002BPEs0mr8LRziDkDTx7UvUnxNYGEUYOLu9V7eJnH5qqk/Z9O7AcjcEXCA1l1E5W4XNs0eb\u002BaRsIgaRdvFEHcGlr0xMQbHZQgPsbPphq5nXBlZRHE3Lf8I1LsUpwu67psFD3B9z0Y7og3K6ENoi0yftjBgz\u002BUIk60wMFXnKsFDU=",
+      "PasswordHash": null,
+      "BlockchainHash": "004e0ba928a4c398cda67dc66ca30a19ef7119e0c534b03088808ac83cbe1d47",
+      "CreatedDate": "2026-04-08T23:20:41.0517148+05:30"
+    },
+    {
+      "Id": 3005,
+      "FirstName": "Sayoj",
+      "LastName": "rane",
+      "Specialty": "General",
+      "LicenseNumber": "PENDING",
+      "Email": "sayoj@gmail.com",
+      "Phone": "000-0000",
+      "YearsOfExperience": 0,
+      "PublicKey": "MIIBCgKCAQEAwWeRXU14GI0M8OWYrR9Rti7FYo4/wEbAT3cSoReooNyuFk2j0ql3vrVNLWZN6YsUytOVgga0VkH\u002BPGYNMGq8CzSRKMDvIlub6ToLasWk42Ktx7QVwYf3ObSNtI/kdH\u002BdoMIweiXD0acLgkBxGUO\u002Bj8s4Nt7qWnmi7gUFd7n8\u002BAeafigycZWtnG2\u002BszB6oNr\u002BV0rpH1iUfN/hOlUZbUmshHyq0ZniGd9H6SPKNgPYhLzfZWQDgxIqKS4u/ZPZDvZF1x\u002BIMSX9YzN\u002BCLdafwp0Fvefq5PVhd01RrUOm89JGOlqclR/dfRaAZloB3IWHK8UbdgpzJA8yE74rbpv84EZEQIDAQAB",
+      "PrivateKey": "MIIEpAIBAAKCAQEAwWeRXU14GI0M8OWYrR9Rti7FYo4/wEbAT3cSoReooNyuFk2j0ql3vrVNLWZN6YsUytOVgga0VkH\u002BPGYNMGq8CzSRKMDvIlub6ToLasWk42Ktx7QVwYf3ObSNtI/kdH\u002BdoMIweiXD0acLgkBxGUO\u002Bj8s4Nt7qWnmi7gUFd7n8\u002BAeafigycZWtnG2\u002BszB6oNr\u002BV0rpH1iUfN/hOlUZbUmshHyq0ZniGd9H6SPKNgPYhLzfZWQDgxIqKS4u/ZPZDvZF1x\u002BIMSX9YzN\u002BCLdafwp0Fvefq5PVhd01RrUOm89JGOlqclR/dfRaAZloB3IWHK8UbdgpzJA8yE74rbpv84EZEQIDAQABAoIBAAEQuftClvvDoyOckCe7\u002BW5AebPeRrmfaiXF6SNcBwDD1m2nBdT\u002BO/uf8gni\u002B2Di9D1dxwANW2byPB1HDqGKpPiG1Jnd3jNZP9WcDT4MUqkx/PURp\u002BEGB7WYqgMpm7\u002BMiGi/SRcTKC36dpTEGBtkhSMzol6jAbV34A7hljMfoiYXmigVcCMhtlUnVBzLMYIcJShHVp23hvi6FNMlGcUPrkFZoDzKTMHz00zALA9dJKw9oze8AmytzYwCzQUOqdnjys\u002BsZuPgBwkfiS1joyXf8Og9pRz5rjuYzQVo6ncJVU9cc5J9W\u002BFusw3BYXkpaxF/osPbXvEEfnwg3AVaOW4LnsUCgYEAwqjKYFN4Vc07icOxo1pAgC3a4Se8RZNP\u002BEbthqNteZRE6QVvJzvpbTtOO\u002BRbUL9Lksz/duj8M11TAcJdiQPFD5jSdb/9EsPlNZHmyQT3pKTOMspo9s7ZCNUm8Klfg9Mtw4yn8zQ3KGmCai0WmHt\u002BUofRkiHClJwohScKSg0UZ48CgYEA/lmN4rumlk8U8Xr6ufxjswwC5eOnKpDhx3Xwf4bhpcwixndl6MhFzuyc9Xk54NnJneH7e82xGxgyYRll49ykTgYgtKOROTrpXzW0h\u002BUXOEUYJ6cqA2S7Zycj1aX\u002BD/LuweLi46EP0YmZT7qF4EJgFTpRMfwLtH7gI/O4z\u002BcZJV8CgYEAtQRhrdHxRVjk1Oe2eUGkWY5KzLY2zjx/UVIj7\u002BBqHXVT352\u002BD64XFAziY6\u002Bnex9pF8qqhdmDLgDLAAfPE2r\u002BBdMHY5h1rs2ciIR1KNoFsIXReknf8iPIj/4niAT5XY00MXTLec5EvL/hFvt217V/cx/6MvpSCABvbeMwHkyrfOECgYAfSej4YVkm2GedJSG\u002By1uAZRPeL9kalWQQ42NIbNFJUgldHMb\u002BkdR0lgrg7569GE2DDI\u002BhNTZ6PMnFxBgSpcvYhUx0rEJrJeIbgkHJDdeDZoyIJDo43KVpFRmFaLwOPjY8x6pdkiyd/C1N74YUhlXHhrsCSR0vgQQVqB\u002BuA6HGRQKBgQCrrzzR\u002BikV3ivgAJtCrzJN54babiBBbGfital9IdvCsLLJrRllLXNQzgUHaSyoQzRey1nFAgI0\u002BaRmC2Ebj6RilZ8lS\u002BduVqoWcIX9oP7H1CSXZWoyGl5\u002BZfgps2ZlhvKb9kTAis6YEgGjIXtx\u002BxBCVStyvCDbTqDWncRC/VPDjg==",
+      "PasswordHash": "9181771b75fbbbaa4f93f0020a476a3d18f3b98de4ab32e4f83d4d0a1a05741f",
+      "BlockchainHash": "008e9259783d920b190ff7166d64963f9ce90e5f344313e88b82b1780e606e6c",
+      "CreatedDate": "2026-04-24T10:54:14.4865893+05:30"
+    }
+  ],
+  "Bills": [
+    {
+      "Id": 2001,
+      "PatientId": 1001,
+      "ServiceDescription": "Annual Physical Examination",
+      "Amount": 250.00,
+      "ServiceDate": "2026-04-08T23:17:53.3170638+05:30",
+      "Doctor": "Dr. Sarah Mitchell",
+      "DoctorSignature": null,
+      "BlockchainHash": "0026623725d9b3165ff91652274fc74441b04139a59b8313c2fc4e2b0e1ef6dd",
+      "CreatedDate": "2026-04-08T23:17:53.3170976+05:30"
+    },
+    {
+      "Id": 2002,
+      "PatientId": 1002,
+      "ServiceDescription": "Chest X-Ray",
+      "Amount": 450.00,
+      "ServiceDate": "2026-04-08T23:17:53.3268547+05:30",
+      "Doctor": "Dr. Michael Chen",
+      "DoctorSignature": null,
+      "BlockchainHash": "00f962ee727168a5f9fb6c2afcc2d3a174b1bd73772632ad1dcad9d119b22a77",
+      "CreatedDate": "2026-04-08T23:17:53.326855+05:30"
+    },
+    {
+      "Id": 2003,
+      "PatientId": 1003,
+      "ServiceDescription": "Cardiac Stress Test",
+      "Amount": 850.00,
+      "ServiceDate": "2026-04-08T23:17:53.3285164+05:30",
+      "Doctor": "Dr. Robert Hayes",
+      "DoctorSignature": null,
+      "BlockchainHash": "000603d24500ae640cde2462a993cdf87006bdf5d47067d001cba8ac97223535",
+      "CreatedDate": "2026-04-08T23:17:53.3285166+05:30"
+    },
+    {
+      "Id": 2004,
+      "PatientId": 1004,
+      "ServiceDescription": "blood test",
+      "Amount": 750,
+      "ServiceDate": "2026-04-08T23:23:35.4241672+05:30",
+      "Doctor": "dr.sarah",
+      "DoctorSignature": null,
+      "BlockchainHash": "00c1326c67b88950049adc5659c036890575226ae81ac21bb17ab0781003b1b7",
+      "CreatedDate": "2026-04-08T23:23:35.4241698+05:30"
+    }
+  ],
+  "Treatments": [
+    {
+      "Id": 4001,
+      "PatientId": 1006,
+      "DoctorId": 3004,
+      "Notes": "adv-  dolo\r\ncetrizine",
+      "ReportFilePath": "",
+      "DoctorSignature": "jsyiO\u002BZaZvmO2h6fOmJmNsQXRyUQMlNCVvG4DKAEOIPMLTBpM6nTQdogOOgWC0OD8yV7KfZtsqkvd2HqBG7h6QJQ/ylGdNdQL5IAtR45TMwE/Jf9DgtjvmcW0LXuWUvgnLZLaNs4Kv0Eu117o7EV6jSCCI5qRMkpHWLyL7aeLLbu7CAy\u002BiYToJhHgoxf5oDsNGjNmpfR70Qu\u002BQ9c04znP5lmC/byWCijS0vTgDSmtnqwRuZSws13mhXCa7vU4fFZPvU97p5f2r9jqtL3HaimZ5TzZqhwlX4v5PPNzB1Mcwa3IoJ5X6LHG7iP9Stdplfa\u002B006YPdeSsvb070l7x1qOw==",
+      "BlockchainHash": "0050a3a1961954dc37e9de72c8549e54a0648e00dabb7a9bdea9fa4ca834258e",
+      "CreatedDate": "2026-04-09T12:36:18.7536528+05:30"
+    },
+    {
+      "Id": 4002,
+      "PatientId": 1004,
+      "DoctorId": 3004,
+      "Notes": "asdfghjkl",
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report3.webp",
+      "DoctorSignature": "lFWZpBvg98ZZb6\u002BKpZ9H\u002Bc/o98uedKiHuE26amdM5zURsTD7hK3Gq\u002BVHg8j\u002BgXr2w38\u002B19mig6QfVS/imDX//4iyT0fR6EwphQZA/bQzh8jTbLtKbaZqnIF6ufqeKQ1eBpXhucef6mbdTTUk7X\u002BpW1m1J/mzY8RkUj6cS7OmOD\u002Bh8yuOG5aLvu8HE1j0Dm33orulFY5Zmd0bJWC6O9dt/aNQZ1FuRP4PM00Vy1HNTIekRaF4E1B1jR6i5Wp\u002Bq5muMIQXvgCNWmNljJtfCkiYFvCS5Ir8JMd2CBoj0HktE5QnO0JE2/nfgoYzWUDYKjoEy25IlYq0bZ6Ush1r6xWQRA==",
+      "BlockchainHash": "0082973e4689ae9c4eba7cfcf7ec9d00dea3472a5f692a50f98278514eb95884",
+      "CreatedDate": "2026-04-09T14:10:01.3009193+05:30"
+    },
+    {
+      "Id": 4003,
+      "PatientId": 1004,
+      "DoctorId": 3004,
+      "Notes": "medicalmadvice",
+      "ReportFilePath": "",
+      "DoctorSignature": "QLtRgip024q9pqsPGP6hvzygHlZQJ14uWtZMVhO7f3K20chUVky5v04TAb0fW1GWdsEgFYM3AXxC9Cie5ve6TruVkRkQToCvCuAwPqZKRudnytONLhwBU4Mh4IE6aA2665frzVgISd9J/7BJExaoFH0F6XHzCaPkbEK2zB0GmQkr7P6Nys7L/W5daUqRHpJknSl8GmbEups/C6otstA6DAp9on6tbhCRAEV\u002BSlutUkfEdLuZww8ebMUj\u002BwkUYYRRyD9YD1LGepaf3N6jsdjusKR0rE\u002B4NbUt8MNNFyqBYCM3SOAITmxFKITpbQEQ3lpvOMBY2kapVyBxtWdoNaoSHA==",
+      "BlockchainHash": "00474cdb59978542af85734a77e104d6a51b2cb9b9b19f50af28ca3a3f4f0f5d",
+      "CreatedDate": "2026-04-24T10:48:50.0705767+05:30"
+    },
+    {
+      "Id": 4004,
+      "PatientId": 1004,
+      "DoctorId": 3005,
+      "Notes": "asdtyui",
+      "ReportFilePath": "",
+      "DoctorSignature": "VIM7lJdGJVjKEJZKMU8DQzqpiOLqAcWbZ9YG/P4BXf\u002BUUDpVHyKSbz5KFPfOA2GiMAZR6KmrmUtgOIGgpmHb3i6lyw\u002B64Iwr2cjIK0Qc/VYwukX2Ruug/ACITV43vulbfHvVNfHWnivQ3WSeT/DvreVtOZh4xvTt6fFfv2Wli2/TCev/UqqvSMws7KSZGuDtKXrqQFVE4QfazJ\u002B5Yb18XXKTlbVmV633NNZnOP01cnRd9BhFObVzDoxg12rXXOLJ2WuoFOd\u002Biht\u002BGyjtjzc11uiUbqnanLJVK7TIHAxYPS/KtGfu0Pir3kUWJx9FjvGWsDk/L4lqH67nmKqNu5BllQ==",
+      "BlockchainHash": "0029f1fcd757ee207d4d1c6b66069be6d8a5ea16ed4b94d264c25a213ab73de7",
+      "CreatedDate": "2026-04-24T10:55:19.6418443+05:30"
+    }
+  ],
+  "PatientReports": [
+    {
+      "Id": 5001,
+      "PatientId": 1006,
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report1.png",
+      "HealthScore": 57,
+      "Suggestions": "Your health is fair. Consider regular checkups, regular exercise, and improving your diet.",
+      "BlockchainHash": "003711ff0ec095386813159fe6045ca933e0abc6853f883050c1df32bd3b9b87",
+      "CreatedDate": "2026-04-09T12:58:07.5641664+05:30"
+    },
+    {
+      "Id": 5002,
+      "PatientId": 1006,
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report2.webp",
+      "HealthScore": 47,
+      "Suggestions": "Your health score indicates potential issues. Please consult your doctor for a detailed checkup.",
+      "BlockchainHash": "005ee43ed79acbf34903373b27d262f071294d44196522c3aaceaa9d3ba43aea",
+      "CreatedDate": "2026-04-09T12:59:56.8338524+05:30"
+    },
+    {
+      "Id": 5003,
+      "PatientId": 1006,
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report3.webp",
+      "HealthScore": 49,
+      "Suggestions": "Your health score indicates potential issues. Please consult your doctor for a detailed checkup.",
+      "BlockchainHash": "00ed2842ca5e0ed55e9ee8f4beb3a4f5c7605360de3e7df2ccf8a065cf5422c2",
+      "CreatedDate": "2026-04-09T13:00:48.2019007+05:30"
+    },
+    {
+      "Id": 5004,
+      "PatientId": 1006,
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report4.webp",
+      "HealthScore": 73,
+      "Suggestions": "Your health is fair. Consider regular checkups, regular exercise, and improving your diet.",
+      "BlockchainHash": "002782c28a11db9bc76b152d37bfd7a6992f299ba31e065f543dbacd18e442cb",
+      "CreatedDate": "2026-04-09T13:01:25.8489708+05:30"
+    },
+    {
+      "Id": 5005,
+      "PatientId": 1007,
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report1.png",
+      "HealthScore": 66,
+      "Suggestions": "Your health is fair. Consider regular checkups, regular exercise, and improving your diet.",
+      "BlockchainHash": "00a395f23ce65fa606841bf7cf1904482e7d6cbc82d90dbebd89193e4eb4d998",
+      "CreatedDate": "2026-04-09T14:08:17.2082211+05:30"
+    },
+    {
+      "Id": 5006,
+      "PatientId": 1009,
+      "ReportFilePath": "C:\\Users\\DELL\\Downloads\\report2.webp",
+      "HealthScore": 57,
+      "Suggestions": "Your health is fair. Consider regular checkups, regular exercise, and improving your diet.",
+      "BlockchainHash": "002c6e4ff20a1518e8a6a445b5e7e54d38af534ae0ae632463794f34b15573db",
+      "CreatedDate": "2026-04-24T10:52:22.8889957+05:30"
+    }
+  ],
+  "NextPatientId": 1010,
+  "NextDoctorId": 3006,
+  "NextBillId": 2005,
+  "NextTreatmentId": 4005,
+  "NextReportId": 5007
+}
